@@ -1,5 +1,7 @@
 # Podcast Scraper, Host Emails Finder & RSS Episodes Extractor (MCP)
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-podcast-rss-host-emails-mcp-k99es8)](https://m8ven.ai/mcp/caliberfoundry/podcast-rss-host-emails-mcp?s=readme)
+
 Podcast Scraper, Apple Podcasts Discovery & RSS Host Email Finder. Built by **Caliber Foundry** (`https://caliberfoundry.com/`) with dual **Apify Batch Actor** + real-time **Apify Standby Server Actor (`/mcp`)** support, **Pay-Per-Event** billing (`$0` start fee), and RFC 6890 SSRF protection.
 
 ---
@@ -70,5 +72,5 @@ Zero monthly rental and zero actor start fee:
 
 - **Where do the podcaster emails come from?** Directly from standard public `<itunes:owner><itunes:email>` tags in each podcast's RSS feed.
 - **Can I parse custom RSS URLs directly?** Yes — pass `feedUrls` in batch input or call `extract_podcast_rss_episodes` via MCP.
-- **Local CLI Skill ($19.00 on Agensi):** Available via `https://www.agensi.io/creators/caliberfoundry`
+- **Local CLI Skill ($19.00 on Agensi):** [https://www.agensi.io/skills/podcast-rss-host-emails-episodes-intel](https://www.agensi.io/skills/podcast-rss-host-emails-episodes-intel)
 - **Full Caliber Foundry MCP Catalog:** [https://caliberfoundry.com/mcp/](https://caliberfoundry.com/mcp/)
