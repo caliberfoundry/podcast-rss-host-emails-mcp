@@ -80,7 +80,7 @@ export async function startStandbyPodcastMcpServer(options?: {
       return;
     }
 
-    const reqIdHdr = req.headers['x-apify-request-id'];
+    const reqIdHdr = req.headers['x-actor-request-id'] ?? req.headers['x-apify-request-id'];
     const apifyRequestId = Array.isArray(reqIdHdr) ? reqIdHdr[0] : reqIdHdr;
 
     try {

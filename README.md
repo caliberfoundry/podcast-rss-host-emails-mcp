@@ -1,6 +1,7 @@
 # Podcast Scraper, Host Emails Finder & RSS Episodes Extractor (MCP)
 
 [![M8ven Score](https://m8ven.ai/badge/mcp/caliberfoundry-podcast-rss-host-emails-mcp-k99es8)](https://m8ven.ai/mcp/caliberfoundry/podcast-rss-host-emails-mcp?s=readme)
+[![caliberfoundry/podcast-rss-host-emails-mcp MCP server](https://glama.ai/mcp/servers/caliberfoundry/podcast-rss-host-emails-mcp/badges/score.svg)](https://glama.ai/mcp/servers/caliberfoundry/podcast-rss-host-emails-mcp)
 
 Podcast Scraper, Apple Podcasts Discovery & RSS Host Email Finder. Built by **Caliber Foundry** (`https://caliberfoundry.com/`) with dual **Apify Batch Actor** + real-time **Apify Standby Server Actor (`/mcp`)** support, **Pay-Per-Event** billing (`$0` start fee), and RFC 6890 SSRF protection.
 
