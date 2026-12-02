@@ -1,0 +1,35 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.caliberfoundry/podcast-rss-host-emails-mcp",
+  "title": "Podcast RSS, Host Emails & Episodes Scraper",
+  "description": "Search Apple Podcasts & extract RSS owner emails, episodes, audio links & cadence.",
+  "version": "1.0.0",
+  "websiteUrl": "https://apify.com/caliberfoundry/podcast-rss-host-emails-mcp",
+  "repository": {
+    "url": "https://github.com/caliberfoundry/podcast-rss-host-emails-mcp",
+    "source": "github",
+    "id": "1481042487"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://caliberfoundry--podcast-rss-host-emails-mcp.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Apify API token prefixed with Bearer (e.g. Bearer apify_api_...)",
+          "value": "Bearer {apify_api_token}",
+          "isRequired": true,
+          "isSecret": true,
+          "variables": {
+            "apify_api_token": {
+              "description": "Your Apify API token from https://console.apify.com/settings/integrations",
+              "isRequired": true,
+              "isSecret": true
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

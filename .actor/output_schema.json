@@ -1,0 +1,18 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Podcast RSS & Host Emails Output",
+  "properties": {
+    "dataset": {
+      "type": "string",
+      "title": "Podcasts & Episodes Dataset",
+      "description": "Show profiles (owner email, RSS feed URL, categories, episode count) and extracted episode records with audio URLs.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "summary": {
+      "type": "string",
+      "title": "Podcast Run Summary (JSON)",
+      "description": "Counts of podcasts analyzed, host emails discovered, and episodes extracted.",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/SUMMARY"
+    }
+  }
+}

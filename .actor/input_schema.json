@@ -1,0 +1,55 @@
+{
+  "title": "Podcast RSS, Host Emails & Episodes Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "keywords": {
+      "title": "Podcast Search Keywords",
+      "type": "array",
+      "description": "Topic or niche queries searched on Apple Podcasts API (e.g. [\"startup\", \"ai agents\", \"saas founders\"]).",
+      "editor": "stringList",
+      "prefill": ["startup"],
+      "default": ["startup"]
+    },
+    "feedUrls": {
+      "title": "Direct RSS Feed URLs (Optional)",
+      "type": "array",
+      "description": "Direct public podcast RSS XML URLs to parse without searching Apple Podcasts.",
+      "editor": "stringList",
+      "default": []
+    },
+    "country": {
+      "title": "Apple Podcasts Country Code",
+      "type": "string",
+      "description": "Two-letter ISO storefront country code (us, gb, de, ca, au).",
+      "default": "us",
+      "prefill": "us"
+    },
+    "maxPodcasts": {
+      "title": "Max Podcasts per Keyword",
+      "type": "integer",
+      "description": "Maximum podcasts to resolve and parse per keyword search (1-50).",
+      "default": 5,
+      "prefill": 5,
+      "minimum": 1,
+      "maximum": 50
+    },
+    "maxEpisodesPerPodcast": {
+      "title": "Max Recent Episodes per Show",
+      "type": "integer",
+      "description": "Maximum recent episodes extracted from each RSS feed (0 = show profile & email only, up to 50).",
+      "default": 5,
+      "prefill": 5,
+      "minimum": 0,
+      "maximum": 50
+    },
+    "timeoutMs": {
+      "title": "HTTP Timeout (ms)",
+      "type": "integer",
+      "description": "Per-request timeout to iTunes API and RSS feed hosts in milliseconds.",
+      "default": 10000,
+      "minimum": 1000,
+      "maximum": 30000
+    }
+  }
+}

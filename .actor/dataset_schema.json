@@ -1,0 +1,38 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Podcasts & Host Emails Overview",
+      "transformation": {
+        "fields": [
+          "recordType",
+          "podcastName",
+          "ownerEmail",
+          "ownerName",
+          "feedUrl",
+          "totalEpisodes",
+          "episodeTitle",
+          "pubDate",
+          "duration",
+          "audioUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "recordType": { "label": "Type", "format": "text" },
+          "podcastName": { "label": "Podcast", "format": "text" },
+          "ownerEmail": { "label": "Owner Email", "format": "text" },
+          "ownerName": { "label": "Host / Owner", "format": "text" },
+          "feedUrl": { "label": "RSS Feed", "format": "link" },
+          "totalEpisodes": { "label": "Total Eps", "format": "number" },
+          "episodeTitle": { "label": "Episode Title", "format": "text" },
+          "pubDate": { "label": "Published", "format": "text" },
+          "duration": { "label": "Duration", "format": "text" },
+          "audioUrl": { "label": "Audio Enclosure", "format": "link" }
+        }
+      }
+    }
+  }
+}
