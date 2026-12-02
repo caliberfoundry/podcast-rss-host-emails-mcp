@@ -75,3 +75,25 @@ Zero monthly rental and zero actor start fee:
 - **Can I parse custom RSS URLs directly?** Yes — pass `feedUrls` in batch input or call `extract_podcast_rss_episodes` via MCP.
 - **Local CLI Skill ($19.00 on Agensi):** [https://www.agensi.io/skills/podcast-rss-host-emails-episodes-intel](https://www.agensi.io/skills/podcast-rss-host-emails-episodes-intel)
 - **Full Caliber Foundry MCP Catalog:** [https://caliberfoundry.com/mcp/](https://caliberfoundry.com/mcp/)
+
+## Self-Hosted & Local stdio Mode (Glama / Claude Desktop / Cursor)
+
+Running without Apify runtime environment variables automatically starts standard MCP `stdio` transport:
+
+```json
+{
+  "mcpServers": {
+    "podcast-rss-host-emails-mcp": {
+      "command": "node",
+      "args": ["dist/src/main.js", "--stdio"]
+    }
+  }
+}
+```
+
+Or run via Docker directly over `stdio` or standalone HTTP (`--http`, `PORT=8080`):
+
+```bash
+docker build -t caliberfoundry/podcast-rss-host-emails-mcp .
+docker run -i --rm caliberfoundry/podcast-rss-host-emails-mcp
+```
