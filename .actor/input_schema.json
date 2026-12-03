@@ -22,6 +22,7 @@
       "title": "Apple Podcasts Country Code",
       "type": "string",
       "description": "Two-letter ISO storefront country code (us, gb, de, ca, au).",
+      "editor": "textfield",
       "default": "us",
       "prefill": "us"
     },
@@ -29,6 +30,7 @@
       "title": "Max Podcasts per Keyword",
       "type": "integer",
       "description": "Maximum podcasts to resolve and parse per keyword search (1-50).",
+      "editor": "number",
       "default": 5,
       "prefill": 5,
       "minimum": 1,
@@ -38,6 +40,7 @@
       "title": "Max Recent Episodes per Show",
       "type": "integer",
       "description": "Maximum recent episodes extracted from each RSS feed (0 = show profile & email only, up to 50).",
+      "editor": "number",
       "default": 5,
       "prefill": 5,
       "minimum": 0,
@@ -47,6 +50,7 @@
       "title": "HTTP Timeout (ms)",
       "type": "integer",
       "description": "Per-request timeout to iTunes API and RSS feed hosts in milliseconds.",
+      "editor": "number",
       "default": 10000,
       "minimum": 1000,
       "maximum": 30000
